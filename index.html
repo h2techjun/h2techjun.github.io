@@ -2,20 +2,74 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>H2Tech Jun</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H2Tech Jun — 한국 실무 도구와 인디 게임을 만듭니다</title>
+<meta name="description" content="전기·건축 현장 경험을 바탕으로 한국 실무 계산기와 인디 게임을 만드는 1인 개발자. Workmate(workmate.tools) 운영.">
+<link rel="canonical" href="https://h2techjun.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="H2Tech Jun — 한국 실무 도구와 인디 게임을 만듭니다">
+<meta property="og:description" content="전기·건축 현장 경험을 바탕으로 한국 실무 계산기와 인디 게임을 만드는 1인 개발자.">
+<meta property="og:url" content="https://h2techjun.github.io/">
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 80px auto; padding: 0 20px; color: #222; }
-  h1 { font-size: 28px; }
-  ul { line-height: 1.8; }
-  a { color: #4F46E5; }
+  :root { color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    max-width: 680px; margin: 0 auto; padding: 56px 20px 80px;
+    color: #1f2328; line-height: 1.7;
+  }
+  h1 { font-size: 30px; margin-bottom: 4px; letter-spacing: -0.02em; }
+  .tagline { color: #656d76; margin-top: 0; }
+  h2 { font-size: 18px; margin-top: 40px; padding-bottom: 6px; border-bottom: 1px solid #d1d9e0; }
+  a { color: #0969da; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card { padding: 14px 0; border-bottom: 1px solid #eaeef2; }
+  .card:last-child { border-bottom: none; }
+  .card b { font-size: 16px; }
+  .card p { margin: 4px 0 0; color: #656d76; font-size: 14px; }
+  footer { margin-top: 48px; color: #656d76; font-size: 13px; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6edf3; background: #0d1117; }
+    .tagline, .card p, footer { color: #9198a1; }
+    h2 { border-color: #30363d; }
+    .card { border-color: #21262d; }
+    a { color: #4493f8; }
+  }
 </style>
 </head>
 <body>
 <h1>H2Tech Jun</h1>
-<p>Indie game &amp; app developer.</p>
-<ul>
-  <li>K-Poker — Flutter 화투 로그라이크 게임</li>
-</ul>
-<p><small>Contact: h2techjun [at] gmail [dot] com</small></p>
+<p class="tagline">전기·건축 현장에서 일하다 개발로 넘어온 1인 메이커입니다. 현장에서 매번 반복하던 계산을 도구로 만들고, 틈틈이 게임을 만듭니다.</p>
+
+<h2>만들고 운영하는 것</h2>
+
+<div class="card">
+  <b><a href="https://workmate.tools">Workmate</a></b> — workmate.tools
+  <p>한국 실무자를 위한 무료 계산기 모음. 전선 굵기·차단기 용량(KEC), 연봉 실수령액·퇴직금(근로기준법),
+  전월세 환산·중개수수료(주택임대차보호법)처럼 <b>한국 법령과 KS 표준에 맞춘 계산</b>을 출처와 함께 제공합니다.
+  한국에 사는 외국인을 위한 비자·건강보험·송금 도구와 4개 언어(한국어·영어·중국어·베트남어)를 지원합니다.</p>
+</div>
+
+<div class="card">
+  <b><a href="https://workmate.tools/ko/business-forms">실무 서식</a></b>
+  <p>견적서·거래명세서·근로계약서·차용증·내용증명·위험성평가표 등, 한국 실무에서 바로 쓰는 서식을
+  브라우저에서 채워 인쇄·저장할 수 있게 만들었습니다.</p>
+</div>
+
+<div class="card">
+  <b><a href="https://junhuimine.github.io/k-poker/">K-Poker</a></b>
+  <p>Flutter로 만든 화투 로그라이크 게임. 족보를 모아 덱을 강화하는 방식입니다.</p>
+</div>
+
+<div class="card">
+  <b><a href="https://h2techjun.github.io/defense/">해원문 타워디펜스</a></b>
+  <p>Flutter + Flame으로 만든 타워디펜스 RPG.</p>
+</div>
+
+<h2>연락</h2>
+<p>h2techjun [at] gmail [dot] com</p>
+
+<footer>
+  운영: 에이치투테크(h2tech) · <a href="https://github.com/h2techjun">GitHub</a>
+</footer>
 </body>
 </html>
